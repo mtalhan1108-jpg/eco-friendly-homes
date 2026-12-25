@@ -1,0 +1,312 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    max-width: 100%;
+    max-height: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+header{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+.lahore{
+    color: green;
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: capitalize;
+
+}
+.sargodha ul{
+    display: flex;
+    justify-content: space-between;
+    
+    gap: 30px;
+}
+.sargodha ul li{
+    list-style: none;
+}
+.sargodha ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 30px;}
+ .karachi img{
+width: 100%;
+height: 100;
+display: block;
+filter: brightness(0.5);
+ }   
+.hyderbad{
+    position: relative;
+      
+}
+.faislabad  {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 15vw;
+}
+.faislabad h1{
+    color:white;
+    font-size: 40px;
+    padding-bottom: 4vw;
+    
+
+}
+.faislabad p{
+    width: 60%;
+    padding-bottom: 3vw;
+    color: white;
+}
+.okara a{
+    text-decoration: none;
+    color: aliceblue;
+    width: fit-content;
+  
+}
+.okara{
+    
+    border: 1px solid yellow;
+    background-color: green;
+    border-radius: 3vw;
+    font-size: 2.5vw;
+    padding: 1.5vw 2.5vw;
+    
+}
+.quetta{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 70px;
+    justify-content: flex-start;
+
+}
+.sibi img{
+    width: 100%;
+    border-radius: 15px;
+}
+.bahawalpur h2{
+    margin-bottom: 2vw;
+    font-weight: 800;
+    font-size: 35px;
+    width: 100%;
+
+}
+.bahawalpur p{
+    margin-bottom: 2vw;
+    font-size: 30px;
+    width: 100%;
+}
+.multan{
+      border: 1px solid yellow;
+    background-color: green;
+    border-radius: 3vw;
+    font-size: 2.5vw;
+    padding: 1.5vw 2.5vw;
+}
+.multan a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.bahawalpur{
+    flex: 1;
+}
+.sustainable-image img{
+    /* height: 1000%; */
+    width:100%;
+    display: block;
+    border-radius:16px 0 0 0;
+}
+.sustainable-container h2{
+    display: flex;
+    color: black;
+    font-size: 7vw;
+    justify-content: center;
+    margin-bottom: 4vw;
+}
+.sustainable-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 7vw;
+    padding: 0 2vw;
+    /* flex: 1; */
+    }
+  
+    
+.sustainable-image{
+    flex: 1;
+    /* width: 100%; */
+}
+.sustainable-cards {
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    /* gap: 30px; */
+    /* background: #fff; */
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px -5px;
+}
+.sustainable-text {
+    flex: 1;
+    background: #fff;
+    border-radius: 0 0 20px 20px;
+    padding: 10px 20px;
+}
+
+.sustainable-text .btn {
+    width: fit-content;
+}
+
+
+.sustainable-text h3 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 1vw;
+    font-family: math;
+}
+
+.sustainable-text p {
+    margin-bottom: 2vw;
+    width: 100%;
+    font-weight: 500;
+}
+
+
+.sustainable-container {
+    background: rgb(95 152 10 / 24%);
+    padding: 50px 0;
+}  
+.btn{
+    background-color: green;
+    font-size: 40px;
+    border-radius: 30px;
+    border: 4px yellow;
+    padding: 0.5vw 1.5vw;
+}  
+.btn a{
+    text-decoration: none;
+    color: #fff;
+}    
+
+.sibi {
+    flex: 1;
+}
+footer.footer{
+    background-color: rgb(1, 74, 1);
+        display: flex;
+    flex-direction: column;
+    gap: 7vw;
+    }
+.div1{
+    display: flex;
+     gap: 7vw;
+    margin-bottom: 1px;
+    padding: 30px;
+}
+.div2{
+     flex: 1;
+     display: flex;
+   
+    justify-content: space-between;
+    border-top : 2px solid white ;
+    padding: 3vw;
+
+    }
+
+.stay-connected{
+    
+    width: 30%;
+} 
+.Navigation ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    
+}
+.icon{
+    display: flex;
+    gap: 20px;
+}
+.poulls p{
+    padding-bottom: 30px;
+}
+.Navigation ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+    
+}
+.properties ul li a{
+    text-decoration: none;
+    margin-bottom: 1vw;
+    color: whitesmoke;
+    
+}
+.properties ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.properties h3{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+.Navigation h3{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+.wazir{
+    margin-left: 30px;
+}
+.stay-connected h3{
+    font-size: 25px;
+    color: #fff;
+    padding-bottom:30px ;
+}
+
+
+    
+    
+.kharan{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Navigation{
+    width: 20%;
+}
+.properties{
+    width: 20%;
+}
+.poulls h2{
+    font-size: 35px;
+    color: yellowgreen;
+}
+
+
+.privacy-left{
+    color: #fff;
+}
+.privacy-right a{
+    color: #fff;
+    text-decoration: none;
+}
+.privacy-right{
+    list-style: decimal;
+    
+}
+.kharan label{
+    color: whitesmoke;
+}
+.poulls p{
+    color: whitesmoke;
+}
